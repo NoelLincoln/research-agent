@@ -1,0 +1,14 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+langchain==0.3.25
+langchain-anthropic==0.3.15
+langgraph==0.2.87
+tavily-python==0.5.0
+pydantic==2.10.6
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+psycopg2-binary==2.9.10
+httpx==0.28.1
+ruff==0.9.0
+pytest==8.3.4
+pytest-asyncio==0.25.3

@@ -1,0 +1,17 @@
+{
+  "name": "research-agent",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && ./venv/bin/uvicorn app.main:app --reload --host 0.0.0.0 --port 8000",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "scaffold": "npx tsx scripts/scaffold.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^9",
+    "tsx": "^4"
+  }
+}
